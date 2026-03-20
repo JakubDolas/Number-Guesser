@@ -7,7 +7,7 @@ Projekt ten to system klasyfikacji wzorców oparty na 10 niezależnych perceptro
 2. **Algorytm PLA**: Algorytm uczenia, który przechowuje najlepszy dotychczasowy zestaw wag, zapewniając stabilność modelu
 3. **Raportowanie pomyłek**: System szczegółowo wypisuje, na których plikach testowych model poległ.
 
-![Zrzut ekranu działania programu]()
+![Zrzut ekranu działania programu](https://github.com/JakubDolas/Number-Guesser/blob/main/image.png)
 
 ```bash
 cd Number-Guesser
